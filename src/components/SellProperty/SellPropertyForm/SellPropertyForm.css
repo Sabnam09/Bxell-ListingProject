@@ -1,0 +1,58 @@
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 1s ease-in-out;
+}
+
+
+
+.propertyTypeButtons {
+  display: flex;
+  gap: 10px;
+}
+
+.propertyTypeButton {
+  width: 120px;
+  padding: 6px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  color: #008080;
+  border: 1px solid #008080;
+  background-color: transparent;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.propertyTypeButton:hover,
+.propertyTypeButton:focus {
+  color: white;
+  background-color: #008080;
+  border: 1px solid #008080;
+  outline: none; /* Remove default focus outline */
+  box-shadow: none; /* Remove any shadow that might cause a blur effect */
+}
+
+.propertyTypeButton:active {
+  background-color: #007070; /* Optional: Slightly darker color on click */
+  color: white;
+}
+
+.propertyTypeButton.active {
+  background-color: #008080;
+  color: white;
+}
+
+
+button {
+  outline: none;
+  box-shadow: none;
+}

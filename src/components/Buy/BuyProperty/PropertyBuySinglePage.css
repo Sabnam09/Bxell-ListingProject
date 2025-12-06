@@ -1,0 +1,41 @@
+.boldBorder{
+    height: 10px;
+    background: #008080;
+    margin-bottom: 20px;
+}
+.propertySinglePage img{
+    width: 100%;
+}
+.propertyBuyListingBox h5{
+    font-size: 20px;
+    color: black;
+}
+.propertyBuyListingBox{
+    border: 1px solid #06020221;
+    /* box-shadow: 2px 3px 3px 3px #80808073; */
+}
+.aa h5{
+    font-size: 14px;
+}
+.aa p{
+    color: rgb(12, 212, 12);
+    font-weight: bold;
+}
+.ddd p{
+    line-height: 35px;
+}
+.callNowbutnn button{
+    background: #008080;
+    border-radius: 0px;
+    border: none;
+    width: 100%;
+}
+.callNowbutnn button:hover{
+    background: #008080;
+    border-radius: 0px;
+    border: none;
+    width: 100%;
+}
+.mapLocationDiv{
+    margin-top:10px;
+}

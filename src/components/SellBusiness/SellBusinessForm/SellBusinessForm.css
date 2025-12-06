@@ -1,0 +1,135 @@
+.businessListingFormMAinSec {
+    padding: 20px 30px;
+}
+.businessListingFormMAinRow {
+    display: flex;
+    justify-content: center;
+}
+.businessListingFormMainBox {
+    background-color: white;
+    box-shadow: 2px 5px 6px 5px rgb(183 173 173);
+    border-radius: 7px;
+}
+.businessListingFormHed {
+    background-color: #008080;
+    color: white;
+    text-align: center;
+    padding: 10px 0px;
+    /* display: flex; */
+}
+
+.businessListingFormsDiv small{
+    font-size: 13px;
+    margin-left: 3px;
+}
+.businessListingFormsDiv select {
+    padding: 6px 13px;
+    border-radius: 5px;
+}
+.businessListingFormsDiv label {
+    color: #008080;
+    font-size: 14px;
+    font-weight: 700;
+    margin-left: 3px;
+    text-transform: uppercase;
+}
+.businessListingFormsDiv span{
+    color: #008080;
+    font-size: 14px;
+    font-weight: 700;
+    margin-left: 3px;
+    text-transform: uppercase;
+}
+.propertyFormRadio label {
+    color: #008080;
+    font-size: 14px;
+    font-weight: 700;
+    margin-left: 3px;
+    text-transform:capitalize;
+}
+.businessListingFormsRadioDivMAIN{
+    display: flex;
+}
+.currentStatusClosed{
+    margin-left: 20px;
+}
+.additionalDetails h6{
+    margin-top: 20px;
+    color: #008080;
+    font-size: 14px;
+    font-weight: 700;
+    margin-left: 3px;
+    text-transform:capitalize;
+}
+.businessListingFormsRadioDiv label {
+    color: #008080;
+    font-size: 14px;
+    font-weight: 700;
+    margin-left: 3px;
+    text-transform: uppercase;
+}
+.businessListingFormsDiv {
+    margin: 5px 0px;
+}
+.businessListingFormsDiv .invalid-feedback {
+    font-size: 11px;
+}
+
+.businessListingCurrentStratusRadioDiv input {
+    padding: 6px 5px;
+    color: black;
+}
+/* .businessListingCurrentStratusRadioDiv label {
+    color: black;
+} */
+
+.businesListingSubmitButton {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+.businesListingSubmitButton button {
+    background-color: #008080;
+    padding: 10px 40px;
+    border: none;
+    margin-bottom: 20px;
+}
+.businesListingSubmitButton button:hover{
+    background-color: #008080;
+    padding: 10px 40px;
+    border: none;
+    margin-bottom: 20px;
+}
+.businessformStepper{
+    padding: 30px 30px;
+}
+.vallidateRequiredStar{
+    color: red !important;
+    margin-left: 10px;
+}
+.propertyFormStepper{
+    padding: 30px 30px;
+}
+.propertyListingSubmitButton {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+.propertyListingSubmitButton button {
+    background-color: #008080 !important;
+    padding: 10px 40px;
+    border: none;
+    margin-bottom: 20px;
+    color: white;
+}
+.propertyListingSubmitButton button:hover{
+    background-color: #008080 !important;
+    padding: 10px 40px;
+    border: none;
+    margin-bottom: 20px;
+    color: white;
+}
+.proprtytypeRadio{
+    display: flex;
+    justify-content: space-between;
+}

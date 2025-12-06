@@ -1,0 +1,103 @@
+/* .profileListingDetails{
+    background-color: #dae7e7;
+    border-radius: 3px;
+    padding: 5px 20px;
+    margin-bottom: 10px;
+}
+.profileListingDetails h6{
+   margin: 0px;
+   color: coral;
+   font-weight: 600;
+}
+.profileListingDetailsSEC{
+    padding: 5px 10px;
+}
+.profileListingDetailsSEC img {
+    height: 200px;
+    width: 100%;
+    border-radius: 2px;
+} */
+
+
+.profileListingDetailsSEC{
+    padding: 5px 10px;
+}
+
+.propertyBuyListingBox {
+    background: #f9f9f9;
+    padding: 3px 3px;
+    border-radius: 5px;
+    /* box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1); */
+    /* text-align: center; */
+}
+
+.profileListingDetailsSEC{
+    padding: 5px 10px;
+}
+
+.propertyBuyListingBox img {
+    height: 200px;
+    width: 100%;
+    border-radius: 2px;
+    margin-bottom: 15px;
+}
+
+.onOffStatus {
+    margin: 10px 0;
+}
+
+.checked {
+    color: green;
+    font-size: 16px;
+}
+
+.unchecked {
+    color: red;
+    font-size: 16px;
+}
+
+.soldStatus {
+    margin-top: 10px;
+}
+
+.soldButton {
+    background-color: red;
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: not-allowed;
+    width: 100%;
+}
+
+.unsoldButton {
+    background-color: #008080;
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+}
+.unsoldButton:hover{
+    background-color: #008080;
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.listScore {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.lowScore span{
+    color: #ff0000;  /* Red for scores <= 62% */
+}
+
+.highScore span{
+    color: lightgreen;  /* Light green for scores > 62% */
+}
